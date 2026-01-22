@@ -1,0 +1,3 @@
+TST: http://9.234.192.192/Api-Personalizada-3B/consultaOrdenTST.php?orden=3B_96729&apikey=CLIENTE_3B
+
+PRD: http://9.234.192.192/Api-Personalizada-3B/consultaOrden.php?orden=3B-212609&apikey=CLIENTE_3B 
